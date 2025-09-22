@@ -1,1 +1,1 @@
-hi
+I was gonna use this sidebar to link to other pages but there's already a section right above it so use that.
