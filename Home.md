@@ -1,1 +1,1 @@
-Welcome to the solastjs wiki!
+Hello, welcome to the _solastjs wiki_!
